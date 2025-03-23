@@ -1,6 +1,6 @@
 # Swagabond 
 
-* [Home](/)
+* [Home](https://github.com/jordanbleu/swagabond/wiki)
 * [Instruction Set](./Instruction-Set)
 * [API Scoped Templates](./API-Scoped-Templates)
 * [Path Scoped Templates](./Path-Scoped-Templates)
