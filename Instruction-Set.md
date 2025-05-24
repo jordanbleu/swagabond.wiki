@@ -12,7 +12,6 @@ Here's a basic example:
 
 ```yaml
 template_base_directory: .
-output_base_directory: ../../template-output/markdown
 
 for_api:
 - use_template_file: api.scriban
@@ -36,10 +35,6 @@ Here's an explanation of each line in the instruction set:
 ` template_base_directory: .`
 
 This says "look in the same directory as the instruction set for my templates".
-
-` output_base_directory: ../../template-output/markdown`
-
-"Set the base directory for my output files to this directory" (up two levels from the instruction set base director then template-output/markdown).
 
 ` for_api:`
 
@@ -89,10 +84,6 @@ The metadata can contain any arbitrary information you'd like available to your 
 This will be the base directory (relative to the instruction set's directory) to find your template files.
 
 **defaults to '.', aka the same directory as the instruction set.**
-
-#### output_base_directory
-
-Defines the base directory for all output files.  This text is not run through any template processor and should just contain static text.
 
 **defaults to './output'.**
 
