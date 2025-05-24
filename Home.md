@@ -2,13 +2,14 @@
 
 ## What is Swagabond?
 
-Swagabond is a tool for parsing a REST API's OpenAPI Spec, translating it to a simplified object model, and running this model through one or more template files.  
+Swagabond is a tool for mapping API Specs into a common object model for writing templates against.
 
-What these template files do is totally up to you.  Swagabond has a very hands off approach with how it parses the spec, and instead defers the more nuanced logic to the templates themselves. 
+It breaks API information down into a hierarchical structure of API -> Path -> Operation, making iteration logic in templates simple to understand. 
 
-## Writing a template
 
-1. Write an instruction set 
+## Writing Templates - Mile High View
+
 1. Write your template(s)
+1. Write an instruction set (yaml file)
 1. Pass the instruction set file into the CLI
-1. Run it
+1. Run it, configure as a build tool, CI tool, etc
