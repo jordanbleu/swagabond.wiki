@@ -1,4 +1,2 @@
-
 ***
-
-_Swagabond_ Wiki written by Jordan Bleu
+Swagabond Wiki written by Jordan Bleu
