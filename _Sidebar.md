@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/jordanbleu/swagabond/wiki)
 
-## Writing Templates
+### Writing Templates
    * [Instruction Set](./Instruction-Set)
    * [API Scoped Templates](./API-Scoped-Templates)
    * [Path Scoped Templates](./Path-Scoped-Templates)
