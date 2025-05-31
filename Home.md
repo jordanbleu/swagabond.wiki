@@ -4,7 +4,7 @@
 
 Swagabond is a tool for mapping API Specs into a common object model for writing templates against.
 
-It breaks API information down into a hierarchical structure of API -> Path -> Operation, making iteration logic in templates simple to understand. 
+It breaks API information down into a hierarchical structure of API -> Path -> Operation, making iteration logic in templates simple to understand and generate code against
 
 ## What can I do with this?
 
