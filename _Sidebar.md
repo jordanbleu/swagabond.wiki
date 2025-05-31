@@ -5,4 +5,4 @@
 ### Writing Templates
    * [Instruction Set](./Instruction-Set)
    * [Templates](./Templates)
-* [Swagabond CLI]() - todo
+* [Swagabond CLI](./swagabond-cli) - todo
