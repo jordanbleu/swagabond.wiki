@@ -16,7 +16,7 @@ Sure!  I don't have any 'contributing' guidelines yet, so just submit a PR.
 
 ### What CAN'T I do with Swagabond?
 
-* Not every single property from OpenAPI is available yet, and likely won't be in the interest of simplicity 
+* Not every single property from OpenAPI is available yet, and some likely won't be available in the interest of simplicity 
 * If your API uses some odd features like 'additionalProperties', or 'webhooks' that won't be available (for now)
 * If you are using an OpenAPI version ### 3.1, Swagabond won't work for you (Microsoft.OpenApi currently only supports 3.1 and older).
 * If your API requires grouping by tags, this is not currently supported (we group by `path -### operation` only
