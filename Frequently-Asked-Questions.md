@@ -24,7 +24,7 @@ Sure!  I don't have any 'contributing' guidelines yet, so just submit a PR.
 
 > How does this tool differ from things like NSwag, Kiota, or OpenAPI Generator? 
 
-A lot of those tools were written with the sole intention of generating client code.  Swagabond was written to generate whatever you want (client code, documentation, or otherwise).
+A lot of those tools were written with the sole intention of generating client code.  Swagabond was written to generate whatever you want (client code, documentation, or otherwise).  It's fundamentally a lot simpler, and it puts a lot of responsibility in your hands as the template writer. 
 
 
 
