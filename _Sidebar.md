@@ -1,6 +1,7 @@
 # Swagabond Wiki
 
 * [Home](https://github.com/jordanbleu/swagabond/wiki)
+* [FAQs](https://github.com/jordanbleu/swagabond/wiki/Frequently-Asked-Questions)
 
 ### Writing Templates
    * [Starter/Example Templates](https://github.com/jordanbleu/swagabond/wiki/Included-Templates)
