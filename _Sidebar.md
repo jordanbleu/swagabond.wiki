@@ -9,4 +9,4 @@
    * [Templates](./Templates)
    * [Swagabond CLI](./swagabond-cli)
 
-### Using the NuGet Package
+### Swagabond NuGet Package
