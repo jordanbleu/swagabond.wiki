@@ -8,3 +8,5 @@
    * [Instruction Set](./Instruction-Set)
    * [Templates](./Templates)
    * [Swagabond CLI](./swagabond-cli)
+
+### Using the NuGet Package
