@@ -10,3 +10,4 @@
    * [Swagabond CLI](./swagabond-cli)
 
 ### Swagabond NuGet Package
+* [Using the NuGet Package](./Swagabond-NuGet-Package)
