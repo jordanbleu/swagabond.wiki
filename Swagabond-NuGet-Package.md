@@ -38,9 +38,10 @@ dotnet new tool-manifest
 
 This will add a new config file that allows other developers to use the tool without having to manually install it. 
 
-4. Add the Swagabond dotnet tool 
+4. Add the Swagabond dotnet tool
 
-⚠️ Make sure to leave off the `--global` from the previous example 
+> [!CAUTION]
+> Make sure to leave off the `--global` from the previous example 
 
 ```
 dotnet tool install Swagabond.Cli
