@@ -2,7 +2,7 @@
 
 ## FAQs
 
-> What can I do with this thing?
+> # What can I do with this thing?
 
 The sky is the limit!  You can write a template for pretty much anything.  Code, documentation, HTML, json, etc.  
 
