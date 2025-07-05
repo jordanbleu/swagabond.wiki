@@ -2,9 +2,16 @@
 
 ## What is Swagabond?
 
-Swagabond is a tool for mapping API Specs into a common object model for writing templates against.
+Swagabond is a tool for generating code, documentation, or any sorta text from API Specs (currently, OpenAPI specifically).
 
-It breaks API information down into a hierarchical structure of API -> Path -> Operation, making iteration logic in templates simple to understand and generate code against
+Rather than opinionated http client generators out there like NSwag or Kiota, Swagabond is completely driven by templates, meaning
+it can easily be used to generate code for any language.
+
+To make this possible, rather than parsing the openapi spec directly as is, Swagabond re-organizes the structure into its own 
+hierarchical object model (api -> paths -> operations -> etc).  This de-couples us from OpenAPI itself and makes template writing 
+much simpler. 
+
+What does the object model look like? [Take a look here!](https://github.com/jordanbleu/swagabond/blob/main/docs/ApiV1.md)
 
 ## What can I do with this?
 
@@ -15,5 +22,5 @@ You can pretty much generate anything you want.  Code for clients, documentation
 
 1. Write your template(s)
 1. Write an instruction set (yaml file)
-1. Pass the instruction set file into the CLI
-1. Run it, configure as a build tool, CI tool, etc
+1. Pass the instruction set file into the CLI or [Build tool](https://www.nuget.org/packages/Swagabond.Cli)
+1. Automate this in your CI/CD process (or don't, up to you!)
