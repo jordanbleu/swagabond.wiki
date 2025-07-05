@@ -18,7 +18,7 @@ What does the object model look like? [Take a look here!](https://github.com/jor
 You can pretty much generate anything you want.  Code for clients, documentation, post man projects, ascii text art...whatever your heart desires. 
 
 > [!NOTE]  
-> A lot of this wiki will sound very biased towards .NET / C#, however that's mostly because I am mostly a .NET programmer.  Swagabond is completely agnostic to langauage and could be used for Java, Node.js, Swift, Kotlin, anything.
+> A lot of this wiki will sound very biased towards .NET / C#, however that's because I am mostly a .NET programmer.  Swagabond is completely agnostic to langauage and could be used for Java, Node.js, Swift, Kotlin, anything.
 
 ## Writing Templates - The Basics
 
