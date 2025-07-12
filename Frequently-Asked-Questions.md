@@ -16,7 +16,9 @@ That should work just fine!
 
 > ## Which swagger versions are supported? 
 
-I am still working on testing a variety of versions to get a list going, stay tuned.
+Swagger 2.0 and 3.0+ all work great, with only minor differences between 2.0 and 3.0
+
+I haven't tested 2.0 as thoroughly so use it with caution. 
 
 > ## Can I contribute to this repository?
 
