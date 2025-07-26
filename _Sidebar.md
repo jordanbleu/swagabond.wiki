@@ -11,3 +11,4 @@
 
 ### Swagabond NuGet Package
 * [Using the NuGet Package](./Swagabond-NuGet-Package)
+* [NuGet Release Process](./NuGet-Release-Process)
