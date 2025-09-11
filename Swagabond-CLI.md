@@ -19,6 +19,8 @@ best to make it work (things will probably be weird in your output).
 
 * `-p 5`: Max DOP - How many files / templates can be processed simultaneously.  Set to a lower value on older hardware. Set to a higher value if you have a beefy monster PC
 
+## v1.0.4+
+
 * `-v true`: Verbose - if true, tons of detail will be output to the console 
 
 * `-j true`: Dump Json - if true, an entire json output will be included in your output directory.  This will allow you to see exactly what data is available for your templates, (mostly) in the proper hierarchy.  
