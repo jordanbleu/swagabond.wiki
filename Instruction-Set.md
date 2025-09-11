@@ -135,7 +135,7 @@ Same as the above, but the contents of these files will be included AFTER your t
 
 Useful for things like common footers, etc.
 
-#### force_line_endings
+#### force_line_endings - 1.0.4
 
 Allows you to force a particular style of line ending.  Useful for cross-platform development scenarios.
 
