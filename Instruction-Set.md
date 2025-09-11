@@ -135,6 +135,15 @@ Same as the above, but the contents of these files will be included AFTER your t
 
 Useful for things like common footers, etc.
 
+#### force_line_endings
+
+Allows you to force a particular style of line ending.  Useful for cross-platform development scenarios.
+
+Options are:
+* OS_DEFAULT - let's the operating system decide (this is the default)
+* LF - Unix/MacOS/Linux Style line endings
+* CRLF - Windows Style line endings
+
 ## Running multiple templates for root scope
 
 Here's an example of processing the same root object through multiple template files:
